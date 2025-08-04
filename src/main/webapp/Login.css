@@ -1,0 +1,46 @@
+@charset "UTF-8";
+
+body {
+	background-color: #f2f2f2;
+	font-family: Arial, sans-serif;
+}
+
+
+form {
+	background-color: white;
+	padding: 20px;
+	border-radius: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+	width: 400px;
+	margin: auto;
+}
+
+table {
+	width: 100%;
+}
+
+input[type="username"],
+input[type="password"] {
+	width:100%;
+	padding:20px;
+	margin:10px;
+	box-sizing: border-box;
+}
+
+input[type="submit"] {
+	background-color: green;
+	color:white;
+    padding: 10px 20px;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	text-align: center;
+}
+
+a {
+	display: inline-block;
+	margin-top: 20px;
+	text-decoration: none;
+	color: blue;
+	font-weight: bold;
+}
